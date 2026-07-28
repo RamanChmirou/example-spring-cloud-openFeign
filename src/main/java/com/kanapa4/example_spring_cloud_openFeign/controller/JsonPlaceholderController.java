@@ -17,7 +17,6 @@ import java.util.List;
 public class JsonPlaceholderController {
     private final JsonPlaceholderService jsonPlaceholderService;
 
-
     @GetMapping("/posts")
     public ResponseEntity<List<PostDto>> getAllPosts(
             @RequestParam(value = "userId", required = false) Long userId) {
